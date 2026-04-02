@@ -1,0 +1,3 @@
+- Kundenverwaltung (kundenverwaltung): kundennummer[string/text], vorname[string/text], nachname[string/text], firma[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], land[string/text], notizen[string/textarea]
+- Rechnungsverwaltung (rechnungsverwaltung): rechnungsnummer[string/text], rechnungsdatum[date/date], faelligkeitsdatum[date/date], kunde[applookup/select], leistungsbeschreibung[string/textarea], nettobetrag[number], steuersatz[lookup/select], bruttobetrag[number], zahlungsstatus[lookup/radio], zahlungsdatum[date/date], rechnung_notizen[string/textarea]
+  → kunde links to app_id 69cea3bfc4074258388788d7
